@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ambivalent</title>
+
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="js/main.js"></script>
+</head>
+
+<body>
+  <!-- ✅ 이모티콘 소스 (쉼표로 구분) -->
+  <div class="centerEmotes" aria-hidden="true">
+    <div class="emote">
+      :), T_T, D8, ^_^, :-(, +_+, >:(, ?_?, =O
+    </div>
+  </div>
+
+  <!-- ✅ 커스텀 커서 -->
+  <div id="cursorSquare" aria-hidden="true"></div>
+
+  <div class="wrap">
+    <!-- ✅ 중앙 고정 팝업 (title_b + Q1 + resume) -->
+    <div class="win centerWin" id="centerWin">
+      <div class="titlebar">
+        <div class="centerTitle">
+          <img src="assets/ui/title_b.png" alt="Title" decoding="async">
+        </div>
+        <button class="close" type="button" aria-label="Close">×</button>
+      </div>
+
+      <div class="content">
+        <!-- 이미지 + 버튼은 하나의 컨텐츠(같은 카드) -->
+        <div class="card centerCard">
+          <img class="qImg" src="assets/ui/Q1.png" alt="Q1" decoding="async">
+          <a class="resumeBtn" href="#" role="button">resume</a>
+        </div>
+      </div>
+    </div>
+
+<!-- ✅ 중앙 픽셀 밴드 (캔버스) -->
+    <canvas id="pixelBand" aria-hidden="true"></canvas>
+
+    <!-- (선택) 예전 텍스트 마퀴: 지금은 기본 숨김 -->
+    <div class="marquee" aria-hidden="true">
+      <div class="track" id="track"></div>
+    </div>
+
+    <!-- ✅ 하단 네비게이션 -->
+    <div class="nav" id="nav">
+      <!-- 각 항목: 폴더(기본 folder1) + 라벨(기존 단어 이미지) -->
+      <button class="navItem" data-key="sad" aria-pressed="false">
+        <img class="folder" src="assets/ui/folder1.png" alt="" decoding="async">
+        <img class="label" src="assets/ui/sad.png" alt="sad" decoding="async">
+      </button>
+
+      <button class="navItem" data-key="happy" aria-pressed="false">
+        <img class="folder" src="assets/ui/folder1.png" alt="" decoding="async">
+        <img class="label" src="assets/ui/happy.png" alt="happy" decoding="async">
+      </button>
+
+      <button class="navItem" data-key="angry" aria-pressed="false">
+        <img class="folder" src="assets/ui/folder1.png" alt="" decoding="async">
+        <img class="label" src="assets/ui/angry.png" alt="angry" decoding="async">
+      </button>
+
+      <button class="navItem" data-key="surprised" aria-pressed="false">
+        <img class="folder" src="assets/ui/folder1.png" alt="" decoding="async">
+        <img class="label" src="assets/ui/surprised.png" alt="surprised" decoding="async">
+      </button>
+
+      <button class="navItem" data-key="scared" aria-pressed="false">
+        <img class="folder" src="assets/ui/folder1.png" alt="" decoding="async">
+        <img class="label" src="assets/ui/scared.png" alt="scared" decoding="async">
+      </button>
+
+      <button class="navItem" data-key="disgusted" aria-pressed="false">
+        <img class="folder" src="assets/ui/folder1.png" alt="" decoding="async">
+        <img class="label" src="assets/ui/disgusted.png" alt="disgusted" decoding="async">
+      </button>
+    </div>
+  </div>
+</body>
+</html>
